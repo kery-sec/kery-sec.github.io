@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapi Nguiffo Kery Junior | Portfolio</title>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text: #0f172a;
+            --muted: #475569;
+            --accent: #0f4c81;
+            --accent-light: #e0f2fe;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%230f4c81' stroke-opacity='0.06' stroke-width='1.2'%3E%3Cpath d='M0 60h120M60 0v120'/%3E%3Cpath d='M60 22l18 7v14c0 12-7.5 22-18 26-10.5-4-18-14-18-26V29l18-7z'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 120px 120px;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.94);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 1rem 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 2.5rem 1.25rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent);
+            padding: 0.3rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .intro {
+            color: var(--muted);
+            max-width: 620px;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 0.7rem 1.25rem;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        section {
+            margin-top: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.96);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.25rem;
+        }
+
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--muted);
+            margin-bottom: 1rem;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .tag {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            padding: 0.25rem 0.65rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            border-top: 1px solid var(--border);
+            background: rgba(255, 255, 255, 0.94);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Kery<span>.sec</span></div>
+            <a href="#projet">Projet</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="badge">ICT4D · Licence 2 Cybersécurité · Université de Yaoundé I</div>
+        <h1>MAPI NGUIFFO KERY JUNIOR</h1>
+        <p class="intro">
+            Étudiant en cybersécurité à Yaoundé. Je m'intéresse à la sécurité web et j'ai réalisé
+            une première application complète avec l'aide de l'IA : KeryImmo.
+        </p>
+        <a class="btn" href="#projet">Voir KeryImmo</a>
+
+        <section>
+            <h2>Compétences</h2>
+            <div class="card">
+                <div class="tags" style="margin-bottom: 0;">
+                    <span class="tag">Cybersécurité (bases)</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL / SQL</span>
+                    <span class="tag">HTML / CSS</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">C</span>
+                    <span class="tag">Linux (Ubuntu)</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projet">
+            <h2>Réalisation</h2>
+            <div class="card">
+                <h3>KeryImmo</h3>
+                <p>
+                    Application web de gestion locative conçue et développée avec l'assistance de l'IA
+                    (architecture, génération et ajustements), accessible via navigateur, avec espace locataire,
+                    suivi des paiements et gestion des baux.
+                </p>
+                <div class="tags">
+                    <span class="tag">Développement assisté par IA</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">HTML/CSS</span>
+                </div>
+                <a href="https://kery-immo.infinityfreeapp.com/" target="_blank">Ouvrir le lien →</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <div class="card">
+                <p style="margin-bottom: 0;">
+                    Yaoundé, Cameroun — <a href="mailto:adresse@domaine.com">mapinguiffokery@gmail.com</a>
+                </p>
+            </div>
+        </section>
+
+       
+    </main>
+
+    <footer>
+        © 2026 Mapi Nguiffo Kery Junior
+    </footer>
+</body>
+</html>
